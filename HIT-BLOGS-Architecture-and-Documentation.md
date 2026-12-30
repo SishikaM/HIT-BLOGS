@@ -8,6 +8,7 @@ Frontend Technology: React, TypeScript, Vite, Tailwind CSS
 Backend Technology: Python, FastAPI
 Database: MongoDB Atlas
 Frontend Responsibility: Sishika – Frontend Lead
+
 Backend Responsibility: Thirupathi – Backend & AI Lead
 
 ---
